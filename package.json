@@ -1,0 +1,20 @@
+{
+  "name": "binary-search-tree",
+  "version": "1.0.0",
+  "description": "binary search tree, odin project",
+  "homepage": "https://github.com/rudubear/binary-search-tree#readme",
+  "bugs": {
+    "url": "https://github.com/rudubear/binary-search-tree/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rudubear/binary-search-tree.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
